@@ -1,3 +1,2 @@
-Welcome to the FiveM-WUHU-framework wiki
-
-here is the official docs
+docs in here! 
+文档在这！
